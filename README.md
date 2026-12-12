@@ -1,5 +1,7 @@
 # Prayer Times — مواقيت الصلاة
 
+**Live demo:** https://mohamedashraf-web.github.io/prayer-times/
+
 Prayer times and the Hijri date for the ten largest Egyptian cities, read live from the [Aladhan API](https://aladhan.com/prayer-times-api). Shows the next prayer with a live countdown, highlights it in the list, and dims the ones already passed.
 
 ![Screenshot](./screenshot.png)
